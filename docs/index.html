@@ -578,7 +578,7 @@
 
             <div class="button-group">
                 <div class="download-drawer" id="download-drawer">
-                    <a href="https://github.com/brittytino/iRetardgram/releases/latest"
+                    <a href="https://github.com/brittytino/instagram-distraction-free-android-patcher/releases/latest"
                         class="btn btn-primary download-main" id="btn-download"
                         onclick="gtag('event', 'download_apk'); return true;">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
@@ -598,7 +598,7 @@
                     </button>
                     <div class="download-menu" id="download-menu"></div>
                 </div>
-                <a href="https://github.com/brittytino/iRetardgram" class="btn btn-secondary" id="btn-source"
+                <a href="https://github.com/brittytino/instagram-distraction-free-android-patcher" class="btn btn-secondary" id="btn-source"
                     target="_blank" rel="noopener" onclick="gtag('event', 'view_source_code');">
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
                         <path
@@ -827,7 +827,7 @@
         // Fetch latest release from GitHub
         async function fetchLatestRelease() {
             try {
-                const response = await fetch('https://api.github.com/repos/brittytino/iRetardgram/releases/latest');
+                const response = await fetch('https://api.github.com/repos/brittytino/instagram-distraction-free-android-patcher/releases/latest');
                 const data = await response.json();
 
                 const version = data.tag_name;
@@ -859,7 +859,7 @@
             }
 
             try {
-                const response = await fetch('https://api.github.com/repos/brittytino/iRetardgram/contributors?per_page=100');
+                const response = await fetch('https://api.github.com/repos/brittytino/instagram-distraction-free-android-patcher/contributors?per_page=100');
                 const contributors = await response.json();
 
                 if (!Array.isArray(contributors) || contributors.length === 0) {
