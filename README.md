@@ -6,11 +6,11 @@
 <p align="center">A focused Instagram experience for Android</p>
 
 <p align="center">
-  <a href="https://github.com/brittytino/iRetardgram/releases/latest">
-    <img src="https://img.shields.io/github/v/release/brittytino/iRetardgram?style=for-the-badge&label=Latest%20Release&color=10a37f" alt="Latest Release">
+  <a href="https://github.com/brittytino/instagram-distraction-free-android-patcher/releases/latest">
+    <img src="https://img.shields.io/github/v/release/brittytino/instagram-distraction-free-android-patcher?style=for-the-badge&label=Latest%20Release&color=10a37f" alt="Latest Release">
   </a>
-  <a href="https://img.shields.io/github/downloads/brittytino/iRetardgram/total?style=for-the-badge&label=Total%20Downloads&color=0a7ea4">
-    <img src="https://img.shields.io/github/downloads/brittytino/iRetardgram/total?style=for-the-badge&label=Total%20Downloads&color=0a7ea4" alt="Total Downloads">
+  <a href="https://img.shields.io/github/downloads/brittytino/instagram-distraction-free-android-patcher/total?style=for-the-badge&label=Total%20Downloads&color=0a7ea4">
+    <img src="https://img.shields.io/github/downloads/brittytino/instagram-distraction-free-android-patcher/total?style=for-the-badge&label=Total%20Downloads&color=0a7ea4" alt="Total Downloads">
   </a>
   <a href="https://discord.gg/Z9QvMw8s76">
     <img src="https://img.shields.io/badge/Discord-Join%20Server-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join Discord">
@@ -18,14 +18,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/brittytino/iRetardgram/actions/workflows/ci.yml">
-    <img src="https://img.shields.io/github/actions/workflow/status/brittytino/iRetardgram/ci.yml?branch=main&label=CI&style=flat" alt="CI">
+  <a href="https://github.com/brittytino/instagram-distraction-free-android-patcher/actions/workflows/ci.yml">
+    <img src="https://img.shields.io/github/actions/workflow/status/brittytino/instagram-distraction-free-android-patcher/ci.yml?branch=main&label=CI&style=flat" alt="CI">
   </a>
-  <a href="https://github.com/brittytino/iRetardgram/actions/workflows/release.yml">
-    <img src="https://img.shields.io/github/actions/workflow/status/brittytino/iRetardgram/release.yml?branch=main&label=Release&style=flat" alt="Release">
+  <a href="https://github.com/brittytino/instagram-distraction-free-android-patcher/actions/workflows/release.yml">
+    <img src="https://img.shields.io/github/actions/workflow/status/brittytino/instagram-distraction-free-android-patcher/release.yml?branch=main&label=Release&style=flat" alt="Release">
   </a>
-  <a href="https://github.com/brittytino/iRetardgram/actions/workflows/pages.yml">
-    <img src="https://img.shields.io/github/actions/workflow/status/brittytino/iRetardgram/pages.yml?branch=main&label=Docs&style=flat" alt="Docs">
+  <a href="https://github.com/brittytino/instagram-distraction-free-android-patcher/actions/workflows/pages.yml">
+    <img src="https://img.shields.io/github/actions/workflow/status/brittytino/instagram-distraction-free-android-patcher/pages.yml?branch=main&label=Docs&style=flat" alt="Docs">
   </a>
 </p>
 
@@ -60,7 +60,7 @@ Credits to upstream: https://github.com/jean-voila/FeurStagram
 
 ## Download
 
-1. Open the latest release: https://github.com/brittytino/iRetardgram/releases/latest
+1. Open the latest release: https://github.com/brittytino/instagram-distraction-free-android-patcher/releases/latest
 2. Download one of the APK variants:
 - stories enabled
 - stories blocked
